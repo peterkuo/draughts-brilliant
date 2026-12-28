@@ -1,0 +1,7 @@
+{
+  "appId": "draughts-brilliant",
+  "version": "v001",
+  "license": "GPL-3.0",
+  "kit": "webapp-kit",
+  "profile": "two-player-game-brilliant"
+}
